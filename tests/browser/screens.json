@@ -1,0 +1,722 @@
+{
+ "width": 1366,
+ "height": 768,
+ "steps": [
+  {
+   "resize": [
+    1366,
+    768
+   ]
+  },
+  {
+   "goto": "{{BASE}}#home",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "home_1366x768_light：页面无滚动溢出"
+  },
+  {
+   "shot": "home_1366x768_light.png"
+  },
+  {
+   "goto": "{{BASE}}#seq",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "seq_1366x768_light：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "seq_1366x768_light：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "seq_1366x768_light：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "seq_1366x768_light.png"
+  },
+  {
+   "goto": "{{BASE}}#conv",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "conv_1366x768_light：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "conv_1366x768_light：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "conv_1366x768_light：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "conv_1366x768_light.png"
+  },
+  {
+   "goto": "{{BASE}}#dft",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "dft_1366x768_light：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "dft_1366x768_light：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "dft_1366x768_light：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "dft_1366x768_light.png"
+  },
+  {
+   "goto": "{{BASE}}#leakage",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "leakage_1366x768_light：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "leakage_1366x768_light：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "leakage_1366x768_light：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "leakage_1366x768_light.png"
+  },
+  {
+   "goto": "{{BASE}}#fft",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "fft_1366x768_light：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "fft_1366x768_light：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "fft_1366x768_light：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "fft_1366x768_light.png"
+  },
+  {
+   "goto": "{{BASE}}#block",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "block_1366x768_light：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "block_1366x768_light：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "block_1366x768_light：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "block_1366x768_light.png"
+  },
+  {
+   "goto": "{{BASE}}#ztrans",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "ztrans_1366x768_light：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "ztrans_1366x768_light：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "ztrans_1366x768_light：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "ztrans_1366x768_light.png"
+  },
+  {
+   "goto": "{{BASE}}#iir",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "iir_1366x768_light：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "iir_1366x768_light：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "iir_1366x768_light：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "iir_1366x768_light.png"
+  },
+  {
+   "goto": "{{BASE}}#fir",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "fir_1366x768_light：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "fir_1366x768_light：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "fir_1366x768_light：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "fir_1366x768_light.png"
+  },
+  {
+   "goto": "{{BASE}}#train",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "train_1366x768_light：页面无滚动溢出"
+  },
+  {
+   "shot": "train_1366x768_light.png"
+  },
+  {
+   "resize": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "goto": "{{BASE}}#home",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "home_1920x1080_light：页面无滚动溢出"
+  },
+  {
+   "shot": "home_1920x1080_light.png"
+  },
+  {
+   "goto": "{{BASE}}#seq",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "seq_1920x1080_light：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "seq_1920x1080_light：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "seq_1920x1080_light：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "seq_1920x1080_light.png"
+  },
+  {
+   "goto": "{{BASE}}#conv",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "conv_1920x1080_light：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "conv_1920x1080_light：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "conv_1920x1080_light：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "conv_1920x1080_light.png"
+  },
+  {
+   "goto": "{{BASE}}#dft",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "dft_1920x1080_light：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "dft_1920x1080_light：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "dft_1920x1080_light：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "dft_1920x1080_light.png"
+  },
+  {
+   "goto": "{{BASE}}#leakage",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "leakage_1920x1080_light：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "leakage_1920x1080_light：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "leakage_1920x1080_light：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "leakage_1920x1080_light.png"
+  },
+  {
+   "goto": "{{BASE}}#fft",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "fft_1920x1080_light：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "fft_1920x1080_light：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "fft_1920x1080_light：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "fft_1920x1080_light.png"
+  },
+  {
+   "goto": "{{BASE}}#block",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "block_1920x1080_light：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "block_1920x1080_light：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "block_1920x1080_light：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "block_1920x1080_light.png"
+  },
+  {
+   "goto": "{{BASE}}#ztrans",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "ztrans_1920x1080_light：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "ztrans_1920x1080_light：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "ztrans_1920x1080_light：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "ztrans_1920x1080_light.png"
+  },
+  {
+   "goto": "{{BASE}}#iir",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "iir_1920x1080_light：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "iir_1920x1080_light：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "iir_1920x1080_light：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "iir_1920x1080_light.png"
+  },
+  {
+   "goto": "{{BASE}}#fir",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "fir_1920x1080_light：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "fir_1920x1080_light：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "fir_1920x1080_light：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "fir_1920x1080_light.png"
+  },
+  {
+   "goto": "{{BASE}}#train",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "train_1920x1080_light：页面无滚动溢出"
+  },
+  {
+   "shot": "train_1920x1080_light.png"
+  },
+  {
+   "resize": [
+    2560,
+    1600
+   ]
+  },
+  {
+   "goto": "{{BASE}}#fft",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "fft_2560x1600_light：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "fft_2560x1600_light：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "fft_2560x1600_light：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "fft_2560x1600_light.png"
+  },
+  {
+   "goto": "{{BASE}}#leakage",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "leakage_2560x1600_light：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "leakage_2560x1600_light：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "leakage_2560x1600_light：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "leakage_2560x1600_light.png"
+  },
+  {
+   "goto": "{{BASE}}#iir",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "iir_2560x1600_light：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "iir_2560x1600_light：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "iir_2560x1600_light：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "iir_2560x1600_light.png"
+  },
+  {
+   "goto": "{{BASE}}#fir",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "fir_2560x1600_light：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "fir_2560x1600_light：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "fir_2560x1600_light：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "fir_2560x1600_light.png"
+  },
+  {
+   "resize": [
+    2560,
+    1440
+   ]
+  },
+  {
+   "goto": "{{BASE}}#conv",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "conv_2560x1440_light：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "conv_2560x1440_light：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "conv_2560x1440_light：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "conv_2560x1440_light.png"
+  },
+  {
+   "goto": "{{BASE}}#ztrans",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "ztrans_2560x1440_light：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "ztrans_2560x1440_light：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "ztrans_2560x1440_light：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "ztrans_2560x1440_light.png"
+  },
+  {
+   "goto": "{{BASE}}#fir",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "fir_2560x1440_light：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "fir_2560x1440_light：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "fir_2560x1440_light：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "fir_2560x1440_light.png"
+  },
+  {
+   "goto": "{{BASE}}#train",
+   "wait": 1300
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "train_2560x1440_light：页面无滚动溢出"
+  },
+  {
+   "shot": "train_2560x1440_light.png"
+  },
+  {
+   "resize": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "goto": "{{BASE}}#fft",
+   "wait": 1300
+  },
+  {
+   "eval": "document.documentElement.setAttribute('data-theme','dark');window.dispatchEvent(new Event('resize'));1"
+  },
+  {
+   "wait": 400
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "fft_1920x1080_dark：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "fft_1920x1080_dark：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "fft_1920x1080_dark：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "fft_1920x1080_dark.png"
+  },
+  {
+   "goto": "{{BASE}}#ztrans",
+   "wait": 1300
+  },
+  {
+   "eval": "document.documentElement.setAttribute('data-theme','dark');window.dispatchEvent(new Event('resize'));1"
+  },
+  {
+   "wait": 400
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "ztrans_1920x1080_dark：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "ztrans_1920x1080_dark：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "ztrans_1920x1080_dark：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "ztrans_1920x1080_dark.png"
+  },
+  {
+   "goto": "{{BASE}}#iir",
+   "wait": 1300
+  },
+  {
+   "eval": "document.documentElement.setAttribute('data-theme','dark');window.dispatchEvent(new Event('resize'));1"
+  },
+  {
+   "wait": 400
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "iir_1920x1080_dark：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "iir_1920x1080_dark：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "iir_1920x1080_dark：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "iir_1920x1080_dark.png"
+  },
+  {
+   "goto": "{{BASE}}#fir",
+   "wait": 1300
+  },
+  {
+   "eval": "document.documentElement.setAttribute('data-theme','dark');window.dispatchEvent(new Event('resize'));1"
+  },
+  {
+   "wait": 400
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "fir_1920x1080_dark：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "fir_1920x1080_dark：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "fir_1920x1080_dark：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "fir_1920x1080_dark.png"
+  },
+  {
+   "resize": [
+    1366,
+    768
+   ]
+  },
+  {
+   "goto": "{{BASE}}#fir",
+   "wait": 1300
+  },
+  {
+   "eval": "document.documentElement.setAttribute('data-theme','dark');window.dispatchEvent(new Event('resize'));1"
+  },
+  {
+   "wait": 400
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "fir_1366x768_dark：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "fir_1366x768_dark：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "fir_1366x768_dark：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "fir_1366x768_dark.png"
+  },
+  {
+   "goto": "{{BASE}}#iir",
+   "wait": 1300
+  },
+  {
+   "eval": "document.documentElement.setAttribute('data-theme','dark');window.dispatchEvent(new Event('resize'));1"
+  },
+  {
+   "wait": 400
+  },
+  {
+   "expect": "document.documentElement.scrollWidth <= window.innerWidth + 1 && document.documentElement.scrollHeight <= window.innerHeight + 1",
+   "msg": "iir_1366x768_dark：页面无滚动溢出"
+  },
+  {
+   "expect": "[...document.querySelectorAll('.mod.on .lab.on .cell svg.plot-svg, .mod.on .lab.on .cell svg')].filter(s=>s.closest('.cell').offsetParent && getComputedStyle(s.closest('.cell')).display!=='none').every(s=>{const r=s.getBoundingClientRect();return r.width>=120&&r.height>=90})",
+   "msg": "iir_1366x768_dark：图形区域未被压扁（≥120×90）"
+  },
+  {
+   "expect": "(()=>{const s=document.querySelector('.mod.on .lab.on .lab-side');if(!s)return true;const r=s.getBoundingClientRect();return r.right<=window.innerWidth+1&&r.width>=200})()",
+   "msg": "iir_1366x768_dark：右侧参数栏完整可见（宽 ≥200）"
+  },
+  {
+   "shot": "iir_1366x768_dark.png"
+  }
+ ]
+}

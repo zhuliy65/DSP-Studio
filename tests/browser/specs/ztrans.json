@@ -1,0 +1,23 @@
+{ "width": 1920, "height": 1080, "steps": [
+  {"goto": "{{BASE}}#ztrans", "wait": 1000},
+  {"expect": "document.querySelectorAll('.roc-opt').length === 3", "msg": "极点 0.5、2：三种 ROC"},
+  {"expect": "/0.5 < \\|z\\| < 2/.test(document.querySelector('.roc-opt.on').innerText) && /稳定/.test(document.querySelector('.roc-opt.on').innerText)", "msg": "默认选中 0.5<|z|<2 且稳定"},
+  {"expect": "document.body.innerText.includes('-0.167, -0.333, -0.667, -0.333, -0.167, -0.083, -0.042')", "msg": "中间 ROC：h(−3)…h(3) 与手算 −⅓(0.5)ⁿu(n) − ⁴⁄₃·2ⁿu(−n−1) 一致"},
+  {"expect": "(() => { const t = [...document.querySelectorAll('svg text')].map(e => e.textContent); return !t.some(x => /e-/.test(x)); })()", "msg": "h(n) 杆图数值标签不出现科学计数法挤在一起"},
+  {"shot": "z_two.png"},
+  {"eval": "document.querySelectorAll('.roc-opt')[2].click(); document.querySelector('.roc-opt.on').innerText"},
+  {"expect": "/因果/.test(document.querySelector('.roc-opt.on').innerText) && /不稳定/.test(document.querySelector('.roc-opt.on').innerText)", "msg": "|z|>2：因果不稳定"},
+  {"clickText": "谐振器"}, {"wait": 400},
+  {"expect": "document.querySelectorAll('.roc-opt').length === 2", "msg": "谐振器两种 ROC"},
+  {"shot": "z_res.png"},
+  {"clickText": "二重极点"}, {"wait": 600},
+  {"expect": "/围线积分/.test(document.body.innerText)", "msg": "二重极点用围线积分"},
+  {"eval": "[...document.querySelectorAll('#workspace table')].map(t=>t.innerText).join(' ').match(/h\\(n\\)[^\\n]*/g)"},
+  {"clickText": "+ 极点"},
+  {"eval": "(()=>{const svg=document.querySelector('.cell svg');const r=svg.getBoundingClientRect();const ev=(t,x,y)=>svg.dispatchEvent(new MouseEvent(t,{bubbles:true,clientX:x,clientY:y,button:0}));ev('mousedown',r.x+r.width*0.3,r.y+r.height*0.3);window.dispatchEvent(new MouseEvent('mouseup',{bubbles:true}));return document.querySelectorAll('.roc-opt').length})()"},
+  {"wait": 300},
+  {"shot": "z_add.png"},
+  {"clickText": "FIR 4 点平均"}, {"wait": 400},
+  {"expect": "/0\\.25x\\(n\\)/.test(document.body.innerText) || /差分方程/.test(document.body.innerText)", "msg": "FIR 差分方程"},
+  {"clickText": "系统函数与差分方程"}, {"wait": 200}, {"shot": "z_fir.png"}
+]}

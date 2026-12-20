@@ -1,0 +1,19 @@
+{ "width": 1920, "height": 1080, "steps": [
+  {"goto": "{{BASE}}#leakage", "wait": 1000},
+  {"expect": "/k0 = f0·N\\/fs/.test(document.body.innerText) && /3（整数/.test(document.body.innerText)", "msg": "A：k0=3 整数"},
+  {"expect": "/看不到泄漏/.test(document.body.innerText)", "msg": "A：结论为看不到泄漏"},
+  {"expect": "/\\|X\\(3\\)\\| = 64/.test(document.body.innerText)", "msg": "A：|X(3)|=64"},
+  {"shot": "leak_A.png"},
+  {"clickText": "B 非整周期 L=N=130"}, {"wait": 400},
+  {"expect": "/3\\.0469（非整数/.test(document.body.innerText)", "msg": "B：k0=3.0469"},
+  {"shot": "leak_B.png"},
+  {"clickText": "C 补零 L=128, N=512"}, {"wait": 400},
+  {"expect": "/25 Hz（频谱采样密度/.test(document.body.innerText) && /100 Hz（由观察时长/.test(document.body.innerText)", "msg": "C：F=25，分辨率 100"},
+  {"shot": "leak_C.png"},
+  {"clickText": "D 固定 L 逐步补零"}, {"wait": 300}, {"key": "ArrowRight"}, {"key": "ArrowRight"}, {"wait": 500},
+  {"expect": "/N = 4L = 512/.test(document.body.innerText)", "msg": "D：两步后 N=512"},
+  {"clickText": "E 两个相近正弦"}, {"wait": 600},
+  {"expect": "/分辨不开/.test(document.body.innerText) && /能分开/.test(document.body.innerText)", "msg": "E：L=128 分不开，L=512 能分开"},
+  {"shot": "leak_E.png"},
+  {"clickText": "dB（归一化）"}, {"wait": 400}, {"shot": "leak_E_db.png"}
+]}

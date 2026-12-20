@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DSP Studio · 数字信号处理交互式可视化学习平台</title>
+<!-- BUILD:CSS -->
+<link rel="stylesheet" href="styles/app.css">
+<!-- /BUILD:CSS -->
+</head>
+<body>
+<div id="app" class="app">
+  <header class="topbar">
+    <div class="brand">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="2" y="2" width="20" height="20" rx="4" stroke="var(--accent)"/><path d="M5 15V9M8.5 15V6M12 15v-4M15.5 15V8M19 15v-2" stroke="var(--accent)"/><path d="M4 18.5h16" opacity=".5"/></svg>
+      DSP Studio <span class="ver">数字信号处理交互式学习平台</span>
+    </div>
+    <div class="module-title" id="moduleTitle"></div>
+    <div class="top-actions">
+      <button type="button" class="btn" id="btnReset" title="把当前模块的参数恢复为默认例题">↺ 恢复默认例题</button>
+      <button type="button" class="btn" id="btnExport" title="导出当前模块的参数与计算结果（JSON / CSV）">⤓ 导出结果</button>
+      <button type="button" class="btn" id="btnPresent" title="全屏演示（F）">⛶ 全屏演示</button>
+      <button type="button" class="btn" id="btnTheme" title="切换深浅主题（T）">☾ 深色</button>
+      <button type="button" class="btn" id="btnHelp" title="使用帮助与快捷键">? 帮助</button>
+    </div>
+  </header>
+  <nav class="sidenav" id="nav"></nav>
+  <main class="workspace" id="workspace"></main>
+</div>
+<noscript><p style="padding:20px">DSP Studio 需要启用 JavaScript。</p></noscript>
+<!-- BUILD:JS -->
+<script src="core/complex.js"></script>
+<script src="core/cexpr.js"></script>
+<script src="core/sequence.js"></script>
+<script src="core/dft.js"></script>
+<script src="core/fft.js"></script>
+<script src="core/conv.js"></script>
+<script src="core/window.js"></script>
+<script src="core/poly.js"></script>
+<script src="core/zsys.js"></script>
+<script src="core/iir.js"></script>
+<script src="core/fir.js"></script>
+<script src="core/exam.js"></script>
+<script src="ui/tex.js"></script>
+<script src="ui/widgets.js"></script>
+<script src="ui/plot.js"></script>
+<script src="ui/labkit.js"></script>
+<script src="ui/butterfly.js"></script>
+<script src="ui/practice.js"></script>
+<script src="ui/app.js"></script>
+<script src="modules/home.js"></script>
+<script src="modules/seq.js"></script>
+<script src="modules/conv.js"></script>
+<script src="modules/dft.js"></script>
+<script src="modules/leakage.js"></script>
+<script src="modules/fft.js"></script>
+<script src="modules/block.js"></script>
+<script src="modules/ztrans.js"></script>
+<script src="modules/iir.js"></script>
+<script src="modules/fir.js"></script>
+<script src="modules/train.js"></script>
+<!-- /BUILD:JS -->
+<script>UI.start();</script>
+</body>
+</html>

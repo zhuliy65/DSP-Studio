@@ -1,0 +1,131 @@
+{
+ "total": 2215,
+ "passed": 2215,
+ "failed": 0,
+ "cases": 556,
+ "env": {
+  "time": "2026-12-20 15:00:15",
+  "python": "3.13.5",
+  "numpy": "2.2.4",
+  "node": "v24.23.0",
+  "platform": "Linux-6.12.122+deb13-cloud-amd64-x86_64-with-glibc2.41",
+  "js_time": 1.2147035598754883
+ },
+ "groups": {
+  "DFT/IDFT": {
+   "cases": 39,
+   "total": 96,
+   "passed": 96,
+   "failed": 0
+  },
+  "线性卷积": {
+   "cases": 16,
+   "total": 45,
+   "passed": 45,
+   "failed": 0
+  },
+  "循环卷积": {
+   "cases": 11,
+   "total": 60,
+   "passed": 60,
+   "failed": 0
+  },
+  "FFT 流图": {
+   "cases": 28,
+   "total": 208,
+   "passed": 208,
+   "failed": 0
+  },
+  "IFFT/运算量": {
+   "cases": 14,
+   "total": 87,
+   "passed": 87,
+   "failed": 0
+  },
+  "分段卷积 OLA/OLS": {
+   "cases": 13,
+   "total": 176,
+   "passed": 176,
+   "failed": 0
+  },
+  "窗函数/凯塞": {
+   "cases": 74,
+   "total": 83,
+   "passed": 83,
+   "failed": 0
+  },
+  "FIR 设计": {
+   "cases": 76,
+   "total": 295,
+   "passed": 295,
+   "failed": 0
+  },
+  "FIR 指标实测": {
+   "cases": 14,
+   "total": 47,
+   "passed": 47,
+   "failed": 0
+  },
+  "FIR 最短长度": {
+   "cases": 13,
+   "total": 57,
+   "passed": 57,
+   "failed": 0
+  },
+  "巴特沃思/模拟滤波器": {
+   "cases": 33,
+   "total": 197,
+   "passed": 197,
+   "failed": 0
+  },
+  "IIR 数字设计": {
+   "cases": 15,
+   "total": 217,
+   "passed": 217,
+   "failed": 0
+  },
+  "模数映射 impinv/bilinear": {
+   "cases": 16,
+   "total": 40,
+   "passed": 40,
+   "failed": 0
+  },
+  "频响/群延迟/求根": {
+   "cases": 25,
+   "total": 41,
+   "passed": 41,
+   "failed": 0
+  },
+  "Z 变换": {
+   "cases": 14,
+   "total": 176,
+   "passed": 176,
+   "failed": 0
+  },
+  "频谱泄漏": {
+   "cases": 11,
+   "total": 160,
+   "passed": 160,
+   "failed": 0
+  },
+  "表达式/序列解析": {
+   "cases": 68,
+   "total": 83,
+   "passed": 83,
+   "failed": 0
+  },
+  "异常参数": {
+   "cases": 43,
+   "total": 43,
+   "passed": 43,
+   "failed": 0
+  },
+  "序列运算/答案判定": {
+   "cases": 21,
+   "total": 104,
+   "passed": 104,
+   "failed": 0
+  }
+ },
+ "failures": []
+}

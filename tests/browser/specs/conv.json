@@ -1,0 +1,21 @@
+{ "width": 1920, "height": 1080, "steps": [
+  {"goto": "{{BASE}}#conv", "wait": 900},
+  {"key": "End"}, {"wait": 800},
+  {"expect": "/1↑?, 3, 6, 5, 3/.test(document.body.innerText)", "msg": "{1,2,3}*{1,1,1} = {1,3,6,5,3}"},
+  {"shot": "conv_lin_end.png"},
+  {"clickText": "负起点序列"}, {"wait": 300},
+  {"eval": "UI.activePlayer.go(9); [...document.querySelectorAll('.kv-row')].map(r=>r.innerText.replace(/\\n/g,' ')).join(' | ')"},
+  {"wait": 900},
+  {"expect": "/n = -1 ～ 2/.test(document.body.innerText)", "msg": "负起点结果 n=-1～2"},
+  {"shot": "conv_neg.png"},
+  {"clickText": "竖式（对位相乘）"}, {"wait": 200}, {"shot": "conv_aux.png"},
+  {"clickText": "循环 N=4（有混叠）"}, {"wait": 500},
+  {"expect": "/8, 7, 6, 9/.test(document.body.innerText)", "msg": "N=4 循环卷积 {8,7,6,9}"},
+  {"expect": "/n = 0, 1/.test(document.body.innerText)", "msg": "混叠位置 n=0,1"},
+  {"key": "ArrowRight"}, {"key": "ArrowRight"}, {"wait": 600},
+  {"shot": "conv_circ4.png"},
+  {"clickText": "三种方法对照"}, {"wait": 200}, {"shot": "conv_m3.png"},
+  {"clickText": "循环 N=6（=线性）"}, {"wait": 400},
+  {"expect": "/无混叠/.test(document.body.innerText)", "msg": "N=6 无混叠"},
+  {"key": "End"}, {"wait": 500}, {"shot": "conv_circ6.png"}
+]}

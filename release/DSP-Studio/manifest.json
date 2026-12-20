@@ -1,0 +1,80 @@
+{
+  "software": "DSP Studio",
+  "version": "1.0.1",
+  "builtAt": "2026-12-20T13:59:30.983Z",
+  "csp": "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; font-src 'none'; connect-src 'none'; media-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; base-uri 'none'; form-action 'none'",
+  "sources": {
+    "css": [
+      "styles/app.css"
+    ],
+    "js": [
+      "core/complex.js",
+      "core/cexpr.js",
+      "core/sequence.js",
+      "core/dft.js",
+      "core/fft.js",
+      "core/conv.js",
+      "core/window.js",
+      "core/poly.js",
+      "core/zsys.js",
+      "core/iir.js",
+      "core/fir.js",
+      "core/exam.js",
+      "ui/tex.js",
+      "ui/widgets.js",
+      "ui/plot.js",
+      "ui/labkit.js",
+      "ui/butterfly.js",
+      "ui/practice.js",
+      "ui/app.js",
+      "modules/home.js",
+      "modules/seq.js",
+      "modules/conv.js",
+      "modules/dft.js",
+      "modules/leakage.js",
+      "modules/fft.js",
+      "modules/block.js",
+      "modules/ztrans.js",
+      "modules/iir.js",
+      "modules/fir.js",
+      "modules/train.js"
+    ]
+  },
+  "files": [
+    {
+      "file": "index.html",
+      "bytes": 646960,
+      "sha256": "ad3c4ea5b7614773be0db18ddbf22eb40ae63a1400ef7815dedd5f8f0fde57bd"
+    },
+    {
+      "file": "使用指南.md",
+      "bytes": 10660,
+      "sha256": "d14caafce23ae02e7a39b74ee2c630f9acb2fad18aedcec47879cd3848e78ccd"
+    },
+    {
+      "file": "使用说明.txt",
+      "bytes": 905,
+      "sha256": "74dc904dc04bf0a8be2561e1f0278a44beed931f111f2a362da2ed32369d0daf"
+    },
+    {
+      "file": "启动 DSP Studio.bat",
+      "bytes": 344,
+      "sha256": "d02f5232a3953bb350da2f63405d757ab269c401dadba7804716e3edc5b89fb1"
+    },
+    {
+      "file": "已知问题.md",
+      "bytes": 7657,
+      "sha256": "456ac71599c64d65efb69ad8be1c24701d820c6ee01ee1b5d051e5c25754aaa9"
+    },
+    {
+      "file": "数学算法说明.md",
+      "bytes": 16269,
+      "sha256": "6a7b4cf448221085a1630e3c2b7d0bfbdb79a182e094568f42a17a3dcf10edc5"
+    },
+    {
+      "file": "更新日志.md",
+      "bytes": 6900,
+      "sha256": "9afd225f715a9b9abeb2b68021c192548196375efe83aadfe3cd7d136c32e8cc"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{ "width": 1920, "height": 1080, "steps": [
+  {"goto": "{{BASE}}#fir", "wait": 1500},
+  {"eval": "document.querySelectorAll('.mod.on .plot-toolbar').length"},
+  {"download": ".mod.on .plot-toolbar >> nth=1 >> button:has-text('SVG')", "name": "\\.svg$", "minBytes": 2000, "msg": "导出 SVG（FIR 幅频）"},
+  {"download": ".mod.on .plot-toolbar >> nth=1 >> button:has-text('PNG')", "name": "\\.png$", "minBytes": 5000, "msg": "导出 PNG（FIR 幅频，经 canvas 绘制）"},
+  {"download": "#btnExport", "name": "\\.(csv|json)$", "minBytes": 100, "msg": "导出结果（第一个文件）"},
+  {"goto": "{{BASE}}#fft", "wait": 1200},
+  {"download": ".mod.on .plot-toolbar >> nth=0 >> button:has-text('SVG')", "name": "\\.svg$", "minBytes": 2000, "msg": "导出 SVG（蝶形图）"},
+  {"goto": "{{BASE}}#train", "wait": 800},
+  {"click": ".train-nav .seg-btn:has-text('进度管理')"}, {"wait": 300},
+  {"download": "button:has-text('导出进度')", "name": "\\.json$", "minBytes": 100, "msg": "导出练习进度"}
+]}

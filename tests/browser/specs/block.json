@@ -1,0 +1,21 @@
+{ "width": 1920, "height": 1080, "steps": [
+  {"goto": "{{BASE}}#block", "wait": 900},
+  {"expect": "UI.activePlayer && document.querySelectorAll('.cell').length === 4", "msg": "四个图区"},
+  {"key": "ArrowRight"}, {"key": "ArrowRight"}, {"key": "ArrowRight"}, {"wait": 300},
+  {"shot": "block_ola_k0.png"},
+  {"key": "End"}, {"wait": 300},
+  {"expect": "/1, 3, 6, 9, 12, 15, 18, 21, 24, 27, 19, 10/.test(document.querySelector('.tabpane:not(.on)') ? document.body.innerText : '') || /完全一致/.test(document.body.innerText)", "msg": "OLA 与直接卷积一致"},
+  {"shot": "block_ola_done.png"},
+  {"clickText": "重叠相加 N 不足（错误）"}, {"key": "End"}, {"wait": 300},
+  {"expect": "/不一致/.test(document.body.innerText)", "msg": "N 不足时报告不一致"},
+  {"shot": "block_ola_bad.png"},
+  {"clickText": "重叠保留 N=6"}, {"wait": 300},
+  {"eval": "UI.activePlayer.go(3); document.querySelector('.pnl .note').innerText"},
+  {"wait": 300},
+  {"expect": "/丢弃前 2 点 \\{7, 4\\}/.test(document.body.innerText)", "msg": "OLS 第 0 段丢弃 {7,4}"},
+  {"shot": "block_ols_k0.png"},
+  {"key": "End"}, {"wait": 300},
+  {"expect": "/完全一致/.test(document.body.innerText)", "msg": "OLS 与直接卷积一致"},
+  {"clickText": "输出拼装表"}, {"wait": 200},
+  {"shot": "block_ols_done.png"}
+]}

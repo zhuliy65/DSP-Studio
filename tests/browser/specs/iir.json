@@ -1,0 +1,20 @@
+{ "width": 1920, "height": 1080, "steps": [
+  {"goto": "{{BASE}}#iir", "wait": 1200},
+  {"expect": "/4（3\\.2448/.test(document.body.innerText)", "msg": "B七2：N=4（Nexact≈3.245）"},
+  {"expect": "/0\\.74393 ～ 0\\.88443/.test(document.body.innerText)", "msg": "Ωc 范围 0.74393～0.88443"},
+  {"expect": "/0\\.5903/.test(document.body.innerText) && /23\\.48/.test(document.body.innerText)", "msg": "Ωc=0.8：通带 0.5903 dB、阻带 23.48 dB"},
+  {"expect": "/满足全部指标/.test(document.body.innerText)", "msg": "满足指标"},
+  {"shot": "iir_b72.png"},
+  {"clickText": "课件 4.6 例1 带阻"}, {"wait": 500},
+  {"expect": "/0\\.5372[5-9]|0\\.5373/.test(document.body.innerText) && /1\\.3088[0-9]/.test(document.body.innerText) && /0\\.30153/.test(document.body.innerText)", "msg": "带阻系数 ≈0.5373 / −1.3088 / 0.3015（知识库例7）"},
+  {"shot": "iir_bs.png"},
+  {"clickText": "模拟卷 B 七1"}, {"wait": 500},
+  {"expect": "/0\\.2356/.test(document.body.innerText) && /0\\.74187/.test(document.body.innerText) && /0\\.08208/.test(document.body.innerText)", "msg": "B七1：0.23560 z⁻¹ /(1−0.74187z⁻¹+0.08208z⁻²)"},
+  {"shot": "iir_b71.png"},
+  {"clickText": "模拟卷 A 七"}, {"wait": 500},
+  {"expect": "/0\\.42081/.test(document.body.innerText) && /0\\.15838/.test(document.body.innerText)", "msg": "A七：0.42081 与 −0.15838"},
+  {"clickText": "按指标设计"}, {"wait": 300},
+  {"eval": "(()=>{const s=[...document.querySelectorAll('select')].find(x=>[...x.options].some(o=>o.value==='highpass'));s.value='highpass';s.dispatchEvent(new Event('change',{bubbles:true}));const m=[...document.querySelectorAll('.seg-btn')].find(b=>b.innerText==='冲激响应不变');m.click();return document.body.innerText.match(/冲激响应不变法不能设计[^。]*/)})()"},
+  {"expect": "/冲激响应不变法不能设计高通/.test(document.body.innerText)", "msg": "冲激不变高通给出错误说明"},
+  {"shot": "iir_hp_err.png"}
+]}

@@ -1,0 +1,21 @@
+{ "width": 1920, "height": 1080, "steps": [
+  {"goto": "{{BASE}}#fir", "wait": 1500},
+  {"expect": "/汉明窗/.test(document.querySelector('#workspace').innerText) && /经验初选 N\\s*33/.test(document.body.innerText)", "msg": "A八：汉明窗，经验初选 N=33"},
+  {"expect": "/44\\.935 dB/.test(document.body.innerText)", "msg": "A八 N=33 实测 44.935 dB"},
+  {"expect": "/严格达标最短 N\\s*35/.test(document.body.innerText)", "msg": "A八 严格达标 35"},
+  {"shot": "fir_a8.png"},
+  {"clickText": "长度扫描（实测 As）"}, {"wait": 300},
+  {"expect": "/49\\.064/.test(document.body.innerText) && /51\\.161/.test(document.body.innerText)", "msg": "扫描：34→49.064，35→51.161"},
+  {"clickText": "模拟卷 B 八：汉宁高通"}, {"wait": 1200},
+  {"expect": "/汉宁窗/.test(document.body.innerText) && /39\\.069 dB/.test(document.body.innerText) && /严格达标最短 N\\s*33/.test(document.body.innerText)", "msg": "B八：汉宁 31→39.069，严格 33"},
+  {"expect": "/43\\.93/.test(document.body.innerText)", "msg": "扫描含 33→43.930"},
+  {"clickText": "B 八 误取偶数 N=32"}, {"wait": 1000},
+  {"expect": "/II 型/.test(document.body.innerText) && /错误示范/.test(document.body.innerText) && /通带不可用/.test(document.body.innerText)", "msg": "N=32：II 型错误示范"},
+  {"shot": "fir_b8_even.png"},
+  {"clickText": "矩形窗：吉布斯现象"}, {"wait": 1000},
+  {"expect": "/吉布斯/.test(document.body.innerText)", "msg": "矩形窗提示吉布斯"},
+  {"clickText": "带阻（凯塞窗）"}, {"wait": 1500},
+  {"expect": "/凯塞窗（β=5\\.653/.test(document.body.innerText) && /经验初选 N\\s*51/.test(document.body.innerText) && (+(document.body.innerText.match(/严格达标最短 N\\s*(\\d+)/)||[0,0])[1]) % 2 === 1", "msg": "带阻凯塞：β=0.1102×51.3=5.653；N≥52.05/(2.285·0.15π)+1=49.3→50→奇数 51；严格长度为奇数"},
+  {"shot": "fir_bs.png"},
+  {"clickText": "逐行推导"}, {"wait": 200}, {"shot": "fir_steps.png"}
+]}

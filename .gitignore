@@ -1,0 +1,7 @@
+# 浏览器测试每次运行生成的截图与下载文件（可用 node tests/run_all.js 重新生成）
+tests/out/shots/
+# 操作系统与编辑器文件
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp

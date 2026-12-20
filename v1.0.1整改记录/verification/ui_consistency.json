@@ -1,0 +1,128 @@
+{
+ "width": 1600,
+ "height": 1000,
+ "steps": [
+  {
+   "goto": "{{BASE}}#home",
+   "wait": 400
+  },
+  {
+   "eval": "localStorage.setItem('dsp-studio.v1.iir.params', JSON.stringify({\"mode\": \"transform\", \"method\": \"bilinear\", \"num\": \"1\", \"den\": \"1, -1\", \"T\": 1, \"dB\": true})); location.reload()"
+  },
+  {
+   "wait": 700
+  },
+  {
+   "goto": "{{BASE}}#iir",
+   "wait": 1200
+  },
+  {
+   "expect": "[...document.querySelectorAll('svg text.plot-title')].some(t=>/有极点在单位圆上或圆外/.test(t.textContent))",
+   "msg": "IIR：右半平面极点时 z 平面图题不再写“均在单位圆内”"
+  },
+  {
+   "eval": "localStorage.setItem('dsp-studio.v1.iir.params', JSON.stringify({\"mode\": \"design\", \"method\": \"impinv\", \"type\": \"lowpass\", \"T\": 1, \"wp\": 0.5, \"ws\": 0.8, \"Ap\": 2, \"As\": 30, \"cutoff\": \"custom\", \"cutoffValue\": 1.6283, \"dB\": true})); location.reload()"
+  },
+  {
+   "wait": 700
+  },
+  {
+   "goto": "{{BASE}}#iir",
+   "wait": 1200
+  },
+  {
+   "expect": "!/自定义的截止频率超出了可取范围/.test([...document.querySelectorAll('.lab-side, .lab-bottom')].filter(e=>e.getClientRects().length).map(e=>e.textContent).join('\\n'))",
+   "msg": "IIR：截止在可取范围内时不归因于“超出范围”"
+  },
+  {
+   "eval": "localStorage.setItem('dsp-studio.v1.dft.params', JSON.stringify({\"mode\": \"signal\", \"seq\": \"1, 2, 3, 4\", \"N\": 8, \"L\": 4, \"fs\": 1000, \"f0\": 250, \"A\": 1, \"phiDeg\": 0, \"sig\": \"cos\", \"k\": 1})); location.reload()"
+  },
+  {
+   "wait": 700
+  },
+  {
+   "goto": "{{BASE}}#dft",
+   "wait": 1200
+  },
+  {
+   "expect": "/补零（\\$?L/.test([...document.querySelectorAll('.lab-side, .lab-bottom')].filter(e=>e.getClientRects().length).map(e=>e.textContent).join('\\n')) && !/或非整周期截取/.test([...document.querySelectorAll('.lab-side, .lab-bottom')].filter(e=>e.getClientRects().length).map(e=>e.textContent).join('\\n'))",
+   "msg": "DFT：k0 为整数但补零时说明原因是补零"
+  },
+  {
+   "eval": "localStorage.setItem('dsp-studio.v1.leakage.params', JSON.stringify({\"fs\": 12800, \"f0\": 300, \"A\": 1, \"phiDeg\": 0, \"L\": 128, \"N\": 128, \"win\": \"rect\", \"beta\": 7.865, \"two\": true, \"f1\": 300, \"A1\": 1, \"scale\": \"lin\", \"cmp\": false, \"Lcmp\": 512, \"sweep\": false})); location.reload()"
+  },
+  {
+   "wait": 700
+  },
+  {
+   "goto": "{{BASE}}#leakage",
+   "wait": 1200
+  },
+  {
+   "expect": "!/null/.test([...document.querySelectorAll('.lab-side, .lab-bottom')].filter(e=>e.getClientRects().length).map(e=>e.textContent).join('\\n')) && /频率相同/.test([...document.querySelectorAll('.lab-side, .lab-bottom')].filter(e=>e.getClientRects().length).map(e=>e.textContent).join('\\n'))",
+   "msg": "泄漏：f1=f0 时不显示 null"
+  },
+  {
+   "eval": "localStorage.setItem('dsp-studio.v1.seq.params', JSON.stringify({\"gen\": \"custom\", \"x\": \"1, 2, 3\", \"n0\": 0, \"op\": \"flipShift\", \"m\": -2, \"path\": \"B\"})); location.reload()"
+  },
+  {
+   "wait": 700
+  },
+  {
+   "goto": "{{BASE}}#seq",
+   "wait": 1200
+  },
+  {
+   "eval": "[...document.querySelectorAll('button')].filter(b=>b.getClientRects().length && b.textContent.includes('下一步'))[0].click()"
+  },
+  {
+   "wait": 500
+  },
+  {
+   "expect": "(() => { const t = [...document.querySelectorAll('.lab-side, .lab-bottom')].filter(e=>e.getClientRects().length).map(e=>e.textContent).join('\\n'); return /右移 2 → x\\(n−2\\)/.test(t) && !/\\+-|−-/.test(t); })()",
+   "msg": "序列：m=−2 时步骤写成“右移 2 → x(n−2)”，不出现 x(n+-2)"
+  },
+  {
+   "eval": "localStorage.setItem('dsp-studio.v1.fft.params', JSON.stringify({\"N\": 8, \"algo\": \"IFFT\", \"seq\": \"1, 2, 2, 2, 0, 1, 1, 1\", \"showValues\": true, \"showBinary\": true, \"digits\": 3, \"ifftMethod\": \"conj\"})); location.reload()"
+  },
+  {
+   "wait": 700
+  },
+  {
+   "goto": "{{BASE}}#fft",
+   "wait": 1200
+  },
+  {
+   "expect": "[...document.querySelectorAll('.bfly-svg text')].some(t=>/^Nx\\*\\(/.test(t.textContent)) && [...document.querySelectorAll('.bfly-svg text')].some(t=>/^X\\*\\(/.test(t.textContent))",
+   "msg": "FFT：共轭法标注 X*(k) 与 Nx*(n)"
+  },
+  {
+   "eval": "localStorage.setItem('dsp-studio.v1.conv.params', JSON.stringify({\"mode\": \"circ\", \"x\": \"1, 2, 3, 4\", \"xn0\": 0, \"h\": \"1, 1, 1\", \"hn0\": 0, \"N\": 4, \"detail\": true, \"preview\": false, \"ring\": true})); location.reload()"
+  },
+  {
+   "wait": 700
+  },
+  {
+   "goto": "{{BASE}}#conv",
+   "wait": 1200
+  },
+  {
+   "expect": "/起点设置在此模式下不起作用/.test([...document.querySelectorAll('.lab-side, .lab-bottom')].filter(e=>e.getClientRects().length).map(e=>e.textContent).join('\\n'))",
+   "msg": "卷积：循环模式说明起点设置不起作用"
+  },
+  {
+   "eval": "localStorage.setItem('dsp-studio.v1.block.params', JSON.stringify({\"method\": \"ola\", \"x\": \"1,2,3,4,5,6,7,8,9,10\", \"h\": \"1,1,1\", \"L\": 4, \"N\": 5, \"Ns\": 6})); location.reload()"
+  },
+  {
+   "wait": 700
+  },
+  {
+   "goto": "{{BASE}}#block",
+   "wait": 1200
+  },
+  {
+   "expect": "!/其中有效 M−1/.test([...document.querySelectorAll('.lab-side, .lab-bottom')].filter(e=>e.getClientRects().length).map(e=>e.textContent).join('\\n'))",
+   "msg": "分块：N 不足时不写“其中有效 M−1”"
+  }
+ ]
+}

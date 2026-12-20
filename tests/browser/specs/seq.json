@@ -1,0 +1,16 @@
+{ "width": 1920, "height": 1080, "steps": [
+  {"goto": "{{BASE}}#seq", "wait": 900},
+  {"key": "End"}, {"wait": 900},
+  {"expect": "/4↑, 3, 2, 1}　n = 0～3/.test(document.body.innerText)", "msg": "x(2−n) = {4↑,3,2,1}, n=0～3"},
+  {"shot": "seq_A.png"},
+  {"clickText": "典型错误：先右移再翻转"}, {"key": "End"}, {"wait": 900},
+  {"expect": "/错误结果/.test(document.body.innerText) && /n = -4～-1/.test(document.body.innerText)", "msg": "错误路径 x(−n−2) 位于 n=-4～-1"},
+  {"shot": "seq_W.png"},
+  {"clickText": "延拓混叠 N=3"}, {"key": "End"}, {"wait": 500},
+  {"expect": "/\\{5, 2, 3\\}/.test(document.body.innerText)", "msg": "主值区间 {5,2,3}"},
+  {"shot": "seq_period.png"},
+  {"clickText": "R₄(n)·aⁿ"}, {"key": "End"}, {"wait": 500},
+  {"shot": "seq_mul.png"},
+  {"clickText": "翻转 x(−n)"}, {"key": "End"}, {"wait": 900},
+  {"expect": "getComputedStyle(document.querySelectorAll('.cell')[2]).display === 'none'", "msg": "单步运算只显示两张图"}
+]}

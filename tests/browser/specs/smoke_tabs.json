@@ -1,0 +1,543 @@
+{
+ "width": 1920,
+ "height": 1080,
+ "steps": [
+  {
+   "goto": "{{BASE}}#home",
+   "wait": 800
+  },
+  {
+   "goto": "{{BASE}}#seq",
+   "wait": 900
+  },
+  {
+   "click": ".mod-tab[data-tab=theory] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=examples] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=practice] >> visible=true"
+  },
+  {
+   "wait": 200
+  },
+  {
+   "expect": "(()=>{const v=[...document.querySelectorAll('.prac-field')].filter(r=>r.offsetParent);return v.length>0 && v.every(r=>r.querySelector('.prac-lab').getBoundingClientRect().width>4)})()",
+   "msg": "练习题每个输入框都有可见的标签"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=mistakes] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=lab] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "expect": "!/undefined|NaN|\\[object Object\\]/.test(document.querySelector('#workspace')?document.querySelector('#workspace').innerText:document.body.innerText)",
+   "msg": "seq：交互实验页无 undefined/NaN"
+  },
+  {
+   "goto": "{{BASE}}#conv",
+   "wait": 900
+  },
+  {
+   "click": ".mod-tab[data-tab=theory] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=examples] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=practice] >> visible=true"
+  },
+  {
+   "wait": 200
+  },
+  {
+   "expect": "(()=>{const v=[...document.querySelectorAll('.prac-field')].filter(r=>r.offsetParent);return v.length>0 && v.every(r=>r.querySelector('.prac-lab').getBoundingClientRect().width>4)})()",
+   "msg": "练习题每个输入框都有可见的标签"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=mistakes] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=lab] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "expect": "!/undefined|NaN|\\[object Object\\]/.test(document.querySelector('#workspace')?document.querySelector('#workspace').innerText:document.body.innerText)",
+   "msg": "conv：交互实验页无 undefined/NaN"
+  },
+  {
+   "goto": "{{BASE}}#dft",
+   "wait": 900
+  },
+  {
+   "click": ".mod-tab[data-tab=theory] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=examples] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=practice] >> visible=true"
+  },
+  {
+   "wait": 200
+  },
+  {
+   "expect": "(()=>{const v=[...document.querySelectorAll('.prac-field')].filter(r=>r.offsetParent);return v.length>0 && v.every(r=>r.querySelector('.prac-lab').getBoundingClientRect().width>4)})()",
+   "msg": "练习题每个输入框都有可见的标签"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=mistakes] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=lab] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "expect": "!/undefined|NaN|\\[object Object\\]/.test(document.querySelector('#workspace')?document.querySelector('#workspace').innerText:document.body.innerText)",
+   "msg": "dft：交互实验页无 undefined/NaN"
+  },
+  {
+   "goto": "{{BASE}}#leakage",
+   "wait": 900
+  },
+  {
+   "click": ".mod-tab[data-tab=theory] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=examples] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=practice] >> visible=true"
+  },
+  {
+   "wait": 200
+  },
+  {
+   "expect": "(()=>{const v=[...document.querySelectorAll('.prac-field')].filter(r=>r.offsetParent);return v.length>0 && v.every(r=>r.querySelector('.prac-lab').getBoundingClientRect().width>4)})()",
+   "msg": "练习题每个输入框都有可见的标签"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=mistakes] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=lab] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "expect": "!/undefined|NaN|\\[object Object\\]/.test(document.querySelector('#workspace')?document.querySelector('#workspace').innerText:document.body.innerText)",
+   "msg": "leakage：交互实验页无 undefined/NaN"
+  },
+  {
+   "goto": "{{BASE}}#fft",
+   "wait": 900
+  },
+  {
+   "click": ".mod-tab[data-tab=theory] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=examples] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=practice] >> visible=true"
+  },
+  {
+   "wait": 200
+  },
+  {
+   "expect": "(()=>{const v=[...document.querySelectorAll('.prac-field')].filter(r=>r.offsetParent);return v.length>0 && v.every(r=>r.querySelector('.prac-lab').getBoundingClientRect().width>4)})()",
+   "msg": "练习题每个输入框都有可见的标签"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=mistakes] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=lab] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "expect": "!/undefined|NaN|\\[object Object\\]/.test(document.querySelector('#workspace')?document.querySelector('#workspace').innerText:document.body.innerText)",
+   "msg": "fft：交互实验页无 undefined/NaN"
+  },
+  {
+   "goto": "{{BASE}}#block",
+   "wait": 900
+  },
+  {
+   "click": ".mod-tab[data-tab=theory] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=examples] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=practice] >> visible=true"
+  },
+  {
+   "wait": 200
+  },
+  {
+   "expect": "(()=>{const v=[...document.querySelectorAll('.prac-field')].filter(r=>r.offsetParent);return v.length>0 && v.every(r=>r.querySelector('.prac-lab').getBoundingClientRect().width>4)})()",
+   "msg": "练习题每个输入框都有可见的标签"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=mistakes] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=lab] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "expect": "!/undefined|NaN|\\[object Object\\]/.test(document.querySelector('#workspace')?document.querySelector('#workspace').innerText:document.body.innerText)",
+   "msg": "block：交互实验页无 undefined/NaN"
+  },
+  {
+   "goto": "{{BASE}}#ztrans",
+   "wait": 900
+  },
+  {
+   "click": ".mod-tab[data-tab=theory] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=examples] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=practice] >> visible=true"
+  },
+  {
+   "wait": 200
+  },
+  {
+   "expect": "(()=>{const v=[...document.querySelectorAll('.prac-field')].filter(r=>r.offsetParent);return v.length>0 && v.every(r=>r.querySelector('.prac-lab').getBoundingClientRect().width>4)})()",
+   "msg": "练习题每个输入框都有可见的标签"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=mistakes] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=lab] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "expect": "!/undefined|NaN|\\[object Object\\]/.test(document.querySelector('#workspace')?document.querySelector('#workspace').innerText:document.body.innerText)",
+   "msg": "ztrans：交互实验页无 undefined/NaN"
+  },
+  {
+   "goto": "{{BASE}}#iir",
+   "wait": 900
+  },
+  {
+   "click": ".mod-tab[data-tab=theory] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=examples] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=practice] >> visible=true"
+  },
+  {
+   "wait": 200
+  },
+  {
+   "expect": "(()=>{const v=[...document.querySelectorAll('.prac-field')].filter(r=>r.offsetParent);return v.length>0 && v.every(r=>r.querySelector('.prac-lab').getBoundingClientRect().width>4)})()",
+   "msg": "练习题每个输入框都有可见的标签"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=mistakes] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=lab] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "expect": "!/undefined|NaN|\\[object Object\\]/.test(document.querySelector('#workspace')?document.querySelector('#workspace').innerText:document.body.innerText)",
+   "msg": "iir：交互实验页无 undefined/NaN"
+  },
+  {
+   "goto": "{{BASE}}#fir",
+   "wait": 900
+  },
+  {
+   "click": ".mod-tab[data-tab=theory] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=examples] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=practice] >> visible=true"
+  },
+  {
+   "wait": 200
+  },
+  {
+   "expect": "(()=>{const v=[...document.querySelectorAll('.prac-field')].filter(r=>r.offsetParent);return v.length>0 && v.every(r=>r.querySelector('.prac-lab').getBoundingClientRect().width>4)})()",
+   "msg": "练习题每个输入框都有可见的标签"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=mistakes] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "click": ".mod-tab[data-tab=lab] >> visible=true"
+  },
+  {
+   "wait": 250
+  },
+  {
+   "expect": "!/undefined|NaN|\\[object Object\\]/.test(document.querySelector('#workspace')?document.querySelector('#workspace').innerText:document.body.innerText)",
+   "msg": "fir：交互实验页无 undefined/NaN"
+  },
+  {
+   "goto": "{{BASE}}#ztrans",
+   "wait": 800
+  },
+  {
+   "click": ".mod-tab[data-tab=theory] >> visible=true"
+  },
+  {
+   "wait": 300
+  },
+  {
+   "expect": "!/\\$[^$\\n]{1,40}\\$/.test(document.body.innerText)",
+   "msg": "ztrans：原理说明无未渲染的 $…$"
+  },
+  {
+   "shot": "ztrans_theory.png"
+  },
+  {
+   "click": ".mod-tab[data-tab=practice] >> visible=true"
+  },
+  {
+   "wait": 200
+  },
+  {
+   "expect": "(()=>{const v=[...document.querySelectorAll('.prac-field')].filter(r=>r.offsetParent);return v.length>0 && v.every(r=>r.querySelector('.prac-lab').getBoundingClientRect().width>4)})()",
+   "msg": "练习题每个输入框都有可见的标签"
+  },
+  {
+   "wait": 300
+  },
+  {
+   "shot": "ztrans_practice.png"
+  },
+  {
+   "goto": "{{BASE}}#iir",
+   "wait": 800
+  },
+  {
+   "click": ".mod-tab[data-tab=theory] >> visible=true"
+  },
+  {
+   "wait": 300
+  },
+  {
+   "expect": "!/\\$[^$\\n]{1,40}\\$/.test(document.body.innerText)",
+   "msg": "iir：原理说明无未渲染的 $…$"
+  },
+  {
+   "shot": "iir_theory.png"
+  },
+  {
+   "click": ".mod-tab[data-tab=practice] >> visible=true"
+  },
+  {
+   "wait": 200
+  },
+  {
+   "expect": "(()=>{const v=[...document.querySelectorAll('.prac-field')].filter(r=>r.offsetParent);return v.length>0 && v.every(r=>r.querySelector('.prac-lab').getBoundingClientRect().width>4)})()",
+   "msg": "练习题每个输入框都有可见的标签"
+  },
+  {
+   "wait": 300
+  },
+  {
+   "shot": "iir_practice.png"
+  },
+  {
+   "goto": "{{BASE}}#fir",
+   "wait": 800
+  },
+  {
+   "click": ".mod-tab[data-tab=theory] >> visible=true"
+  },
+  {
+   "wait": 300
+  },
+  {
+   "expect": "!/\\$[^$\\n]{1,40}\\$/.test(document.body.innerText)",
+   "msg": "fir：原理说明无未渲染的 $…$"
+  },
+  {
+   "shot": "fir_theory.png"
+  },
+  {
+   "click": ".mod-tab[data-tab=practice] >> visible=true"
+  },
+  {
+   "wait": 200
+  },
+  {
+   "expect": "(()=>{const v=[...document.querySelectorAll('.prac-field')].filter(r=>r.offsetParent);return v.length>0 && v.every(r=>r.querySelector('.prac-lab').getBoundingClientRect().width>4)})()",
+   "msg": "练习题每个输入框都有可见的标签"
+  },
+  {
+   "wait": 300
+  },
+  {
+   "shot": "fir_practice.png"
+  },
+  {
+   "eval": "document.documentElement.setAttribute('data-theme','dark');1"
+  },
+  {
+   "goto": "{{BASE}}#fir",
+   "wait": 1200
+  },
+  {
+   "eval": "document.documentElement.setAttribute('data-theme','dark');1"
+  },
+  {
+   "wait": 300
+  },
+  {
+   "shot": "fir_dark.png"
+  },
+  {
+   "goto": "{{BASE}}#ztrans",
+   "wait": 1000
+  },
+  {
+   "eval": "document.documentElement.setAttribute('data-theme','dark');1"
+  },
+  {
+   "wait": 300
+  },
+  {
+   "shot": "z_dark.png"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "checks": [
+  {
+   "name": "SHA256SUMS.txt 与压缩包一致",
+   "ok": true,
+   "detail": "1 个包；不一致 []"
+  },
+  {
+   "name": "解压文件与发行目录逐字节相同、与 manifest 一致",
+   "ok": true,
+   "detail": "8 个文件，解压到 <解压目录>；问题 []"
+  },
+  {
+   "name": "发行版 index.html 与当前 src 重新构建的结果相同（忽略生成时间）",
+   "ok": true,
+   "detail": "565922 字符"
+  },
+  {
+   "name": "解压版 index.html 含全部 v1.0.1 修复标记",
+   "ok": true,
+   "detail": "检查 17 项，缺少 []"
+  },
+  {
+   "name": "解压版 index.html 不含 v1.0.0 的问题代码",
+   "ok": true,
+   "detail": "检查 4 项，残留 []"
+  }
+ ],
+ "extracted": "<解压目录>/DSP-Studio/index.html"
+}
